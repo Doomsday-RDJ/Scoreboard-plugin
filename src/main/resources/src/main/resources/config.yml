@@ -1,0 +1,28 @@
+# GrandSMP Scoreboard Configuration
+title: "&#2B6CB0&lG&#3182CE&lr&#3B82F6&la&#4299E1&ln&#4FD1C5&ld &#63B3ED&lS&#90CDF4&lM&#63B3ED&lP"
+
+# Update interval in ticks (20 ticks = 1 second)
+update-interval: 20
+
+# Keyall countdown duration in seconds (default: 15 minutes = 900)
+keyall-seconds: 1800
+# Command run automatically when keyall hits 0 (leave "" to disable)
+keyall-command: "crate key all common 1"
+
+# Region label shown at the bottom next to ping
+region: "Asia"
+
+# Scoreboard lines (top to bottom, max 15 lines)
+# Built-in placeholders: %keyall%, %playtime%, %ping%, %region%, %kills%, %deaths%
+# Team plugin (BetterTeams): %betterteams_name% (or %betterteams_color%%betterteams_name%)
+lines:
+  - ""
+  - "&#22C55E&l$ &fMoney &#22C55E%vault_eco_balance_formatted%"
+  - "&#A855F7&l★ &fShards &#A855F7%playerpoints_points%"
+  - "&#EF4444&l⚔ &fKills &#EF4444%kills%"
+  - "&#F97316&l☠ &fDeaths &#F97316%deaths%"
+  - "&#38BDF8&l⌛ &fKeyall &#38BDF8%keyall%"
+  - "&#FACC15&l⌚ &fPlaytime &#FACC15%playtime%"
+  - "&#60A5FA&l⚑ &fTeam &#60A5FA%betterteams_name%"
+  - ""
+  - "&7%region% &#38BDF8(%ping%ms)"
