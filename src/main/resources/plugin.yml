@@ -1,0 +1,10 @@
+name: GrandSMPScoreboard
+version: 1.0.0
+main: com.grandsmp.scoreboard.GrandSMPScoreboard
+api-version: '1.21'
+softdepend: [PlaceholderAPI, BetterTeams, Vault]
+commands:
+  gsb:
+    description: Reload or toggle GrandSMP scoreboard
+    usage: /gsb <reload|toggle>
+    permission: grandsmp.scoreboard
